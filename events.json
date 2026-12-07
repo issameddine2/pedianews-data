@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "events": [
     {
       "id": "ebp-eap-exam-2026",
@@ -88,13 +88,19 @@
       "timingNote": null,
       "summary": "ESPGHAN's GI Winter School takes place in Zagreb, Croatia, from 13 to 16 January 2027.",
       "topics": [
-        "Nutrition & Endocrine"
+        "Neonatology",
+        "Infection & Vaccines",
+        "Neurodevelopment",
+        "Respiratory & Allergy",
+        "Nutrition & Endocrine",
+        "Mental Health",
+        "Heart & Oncology"
       ],
       "url": "https://www.espghan.org/knowledge-center/courses/2027/GI-Summer-School"
     },
     {
       "id": "monothematic-conference-on-wilson-s-disease-in-children",
-      "name": "Monothematic Conference on Wilson's Disease in Children",
+      "name": "Monothematic Conference on Wilson's disease in children",
       "organizer": "ESPGHAN",
       "city": "Cluj, Romania",
       "region": "Europe",
@@ -116,7 +122,7 @@
       "start": "2027-04-15",
       "end": "2027-04-16",
       "timingNote": null,
-      "summary": "ESPGHAN's monothematic meeting on cystic fibrosis and hepato-bilio-pancreatic diseases in children is held in Brussels, Belgium, 15 to 16 April 2027.",
+      "summary": "ESPGHAN's monothematic meeting on cystic fibrosis and hepato-bilio-pancreatic diseases in children takes place in Woluwé Saint Lambert (Brussels), Belgium, on 15-16 April 2027.",
       "topics": [
         "Respiratory & Allergy",
         "Nutrition & Endocrine"
@@ -132,11 +138,17 @@
       "start": "2027-05-31",
       "end": "2027-06-04",
       "timingNote": null,
-      "summary": "The 45th Annual Meeting of the European Society for Paediatric Infectious Diseases will take place in Berlin and online.",
+      "summary": "The 45th Annual Meeting of the European Society for Paediatric Infectious Diseases, held in Berlin and online, bringing together experts in paediatric infectious diseases.",
       "topics": [
-        "Infection & Vaccines"
+        "Neonatology",
+        "Infection & Vaccines",
+        "Neurodevelopment",
+        "Respiratory & Allergy",
+        "Nutrition & Endocrine",
+        "Mental Health",
+        "Heart & Oncology"
       ],
-      "url": "https://espidmeeting.org/welcome-to-espid-2027/"
+      "url": "https://espidmeeting.org/"
     },
     {
       "id": "58th-espghan-annual-meeting",
@@ -188,8 +200,8 @@
       "region": "Americas",
       "start": null,
       "end": null,
-      "timingNote": "Dates not stated on the page.",
-      "summary": "Pediatric Academic Societies' 2027 meeting page lists registration, program, abstracts, CME, and key dates, but gives no dates or location.",
+      "timingNote": "Exact dates not stated on the page text",
+      "summary": "The Pediatric Academic Societies' 2027 meeting page links to registration, program, abstracts, workshops, and key dates, but the text gives no dates or location.",
       "topics": [
         "Neonatology",
         "Infection & Vaccines",
