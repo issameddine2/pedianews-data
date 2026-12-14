@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "events": [
     {
       "id": "ebp-eap-exam-2026",
@@ -81,20 +81,14 @@
       "id": "gi-winter-school",
       "name": "GI Winter School",
       "organizer": "ESPGHAN",
-      "city": "Zagreb, Croatia",
+      "city": "Zagreb",
       "region": "Europe",
       "start": "2027-01-13",
       "end": "2027-01-16",
       "timingNote": null,
-      "summary": "ESPGHAN's GI Winter School takes place in Zagreb, Croatia, from 13 to 16 January 2027.",
+      "summary": "ESPGHAN GI Winter School takes place in Zagreb, Croatia, from 13 to 16 January 2027.",
       "topics": [
-        "Neonatology",
-        "Infection & Vaccines",
-        "Neurodevelopment",
-        "Respiratory & Allergy",
-        "Nutrition & Endocrine",
-        "Mental Health",
-        "Heart & Oncology"
+        "Nutrition & Endocrine"
       ],
       "url": "https://www.espghan.org/knowledge-center/courses/2027/GI-Summer-School"
     },
@@ -102,12 +96,12 @@
       "id": "monothematic-conference-on-wilson-s-disease-in-children",
       "name": "Monothematic Conference on Wilson's disease in children",
       "organizer": "ESPGHAN",
-      "city": "Cluj, Romania",
+      "city": "Cluj",
       "region": "Europe",
       "start": "2027-01-28",
       "end": "2027-01-30",
       "timingNote": null,
-      "summary": "ESPGHAN's monothematic conference on Wilson's disease in children is held in Cluj, Romania, from 28 to 30 January 2027.",
+      "summary": "ESPGHAN monothematic conference on Wilson's disease in children is held in Cluj, Romania, from 28 to 30 January 2027.",
       "topics": [
         "Nutrition & Endocrine"
       ],
@@ -117,12 +111,12 @@
       "id": "monothematic-on-cystic-fibrosis-and-hepato-bilio-pancreatic-diseases-in-children",
       "name": "Monothematic on Cystic Fibrosis and Hepato-bilio-pancreatic Diseases in Children",
       "organizer": "ESPGHAN",
-      "city": "Woluwé Saint Lambert (Brussels), Belgium",
+      "city": "Woluwé Saint Lambert (Brussels)",
       "region": "Europe",
       "start": "2027-04-15",
       "end": "2027-04-16",
       "timingNote": null,
-      "summary": "ESPGHAN's monothematic meeting on cystic fibrosis and hepato-bilio-pancreatic diseases in children takes place in Woluwé Saint Lambert (Brussels), Belgium, on 15-16 April 2027.",
+      "summary": "ESPGHAN monothematic meeting on cystic fibrosis and hepato-bilio-pancreatic diseases in children is held in Woluwé Saint Lambert (Brussels), Belgium, 15 to 16 April 2027.",
       "topics": [
         "Respiratory & Allergy",
         "Nutrition & Endocrine"
@@ -138,7 +132,7 @@
       "start": "2027-05-31",
       "end": "2027-06-04",
       "timingNote": null,
-      "summary": "The 45th Annual Meeting of the European Society for Paediatric Infectious Diseases, held in Berlin and online, bringing together experts in paediatric infectious diseases.",
+      "summary": "45th Annual Meeting of the European Society for Paediatric Infectious Diseases, held 31 May–4 June 2027 in Berlin and online.",
       "topics": [
         "Neonatology",
         "Infection & Vaccines",
@@ -179,8 +173,8 @@
       "region": "Europe",
       "start": null,
       "end": null,
-      "timingNote": "Lisbon, 2027; exact dates not stated on the page.",
-      "summary": "ESPGHAN's annual meeting is scheduled for Lisbon in 2027, with exact dates not stated on the page.",
+      "timingNote": "Dates not stated on the page; meeting in Lisbon in 2027.",
+      "summary": "ESPGHAN's next annual meeting is scheduled for Lisbon in 2027, with exact dates not given on the page.",
       "topics": [
         "Neonatology",
         "Infection & Vaccines",
@@ -200,8 +194,8 @@
       "region": "Americas",
       "start": null,
       "end": null,
-      "timingNote": "Exact dates not stated on the page text",
-      "summary": "The Pediatric Academic Societies' 2027 meeting page links to registration, program, abstracts, workshops, and key dates, but the text gives no dates or location.",
+      "timingNote": "Exact dates are not stated on the page; see the Key Dates section.",
+      "summary": "The Pediatric Academic Societies website hosts its 2027 meeting page, with sections for program, abstracts, workshops, registration and key dates.",
       "topics": [
         "Neonatology",
         "Infection & Vaccines",
