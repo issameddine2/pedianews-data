@@ -1,27 +1,6 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "events": [
-    {
-      "id": "ebp-eap-exam-2026",
-      "name": "EBP-EAP Exam 2026",
-      "organizer": "European Academy of Paediatrics",
-      "city": "",
-      "region": "Europe",
-      "start": "2026-11-17",
-      "end": "2026-11-17",
-      "timingNote": null,
-      "summary": "The European Board of Paediatrics – EAP online examination (EBP-EAP) assesses knowledge in essential paediatric training, held on 17 November 2026.",
-      "topics": [
-        "Neonatology",
-        "Infection & Vaccines",
-        "Neurodevelopment",
-        "Respiratory & Allergy",
-        "Nutrition & Endocrine",
-        "Mental Health",
-        "Heart & Oncology"
-      ],
-      "url": "https://eapaediatrics.eu/upcoming-exam/"
-    },
     {
       "id": "kongress-f-r-kinder-und-jugendmedizin-2026",
       "name": "Kongress für Kinder- und Jugendmedizin 2026",
@@ -81,12 +60,12 @@
       "id": "gi-winter-school",
       "name": "GI Winter School",
       "organizer": "ESPGHAN",
-      "city": "Zagreb",
+      "city": "Zagreb, Croatia",
       "region": "Europe",
       "start": "2027-01-13",
       "end": "2027-01-16",
       "timingNote": null,
-      "summary": "ESPGHAN GI Winter School takes place in Zagreb, Croatia, from 13 to 16 January 2027.",
+      "summary": "ESPGHAN GI Winter School in Zagreb, Croatia, running January 13 to 16, 2027, providing paediatric gastroenterology education.",
       "topics": [
         "Nutrition & Endocrine"
       ],
@@ -96,12 +75,12 @@
       "id": "monothematic-conference-on-wilson-s-disease-in-children",
       "name": "Monothematic Conference on Wilson's disease in children",
       "organizer": "ESPGHAN",
-      "city": "Cluj",
+      "city": "Cluj, Romania",
       "region": "Europe",
       "start": "2027-01-28",
       "end": "2027-01-30",
       "timingNote": null,
-      "summary": "ESPGHAN monothematic conference on Wilson's disease in children is held in Cluj, Romania, from 28 to 30 January 2027.",
+      "summary": "ESPGHAN monothematic conference on Wilson's disease in children, held in Cluj, Romania, January 28 to 30, 2027.",
       "topics": [
         "Nutrition & Endocrine"
       ],
@@ -111,12 +90,12 @@
       "id": "monothematic-on-cystic-fibrosis-and-hepato-bilio-pancreatic-diseases-in-children",
       "name": "Monothematic on Cystic Fibrosis and Hepato-bilio-pancreatic Diseases in Children",
       "organizer": "ESPGHAN",
-      "city": "Woluwé Saint Lambert (Brussels)",
+      "city": "Woluwé Saint Lambert (Brussels), Belgium",
       "region": "Europe",
       "start": "2027-04-15",
       "end": "2027-04-16",
       "timingNote": null,
-      "summary": "ESPGHAN monothematic meeting on cystic fibrosis and hepato-bilio-pancreatic diseases in children is held in Woluwé Saint Lambert (Brussels), Belgium, 15 to 16 April 2027.",
+      "summary": "ESPGHAN monothematic course on cystic fibrosis and hepato-bilio-pancreatic diseases in children, held in Woluwé Saint Lambert (Brussels), April 15 to 16, 2027.",
       "topics": [
         "Respiratory & Allergy",
         "Nutrition & Endocrine"
@@ -132,7 +111,7 @@
       "start": "2027-05-31",
       "end": "2027-06-04",
       "timingNote": null,
-      "summary": "45th Annual Meeting of the European Society for Paediatric Infectious Diseases, held 31 May–4 June 2027 in Berlin and online.",
+      "summary": "45th Annual Meeting of the European Society for Paediatric Infectious Diseases, held in Berlin and online, bringing together experts in paediatric infectious diseases.",
       "topics": [
         "Neonatology",
         "Infection & Vaccines",
@@ -143,6 +122,27 @@
         "Heart & Oncology"
       ],
       "url": "https://espidmeeting.org/"
+    },
+    {
+      "id": "58th-annual-meeting",
+      "name": "58th Annual Meeting",
+      "organizer": "ESPGHAN",
+      "city": "Lisbon, Portugal",
+      "region": "Europe",
+      "start": null,
+      "end": null,
+      "timingNote": "Lisbon, 2027; exact dates not stated on the page",
+      "summary": "ESPGHAN's next annual meeting is planned for Lisbon in 2027, with details available on the congress website.",
+      "topics": [
+        "Neonatology",
+        "Infection & Vaccines",
+        "Neurodevelopment",
+        "Respiratory & Allergy",
+        "Nutrition & Endocrine",
+        "Mental Health",
+        "Heart & Oncology"
+      ],
+      "url": "https://espghancongress.org/"
     },
     {
       "id": "58th-espghan-annual-meeting",
@@ -194,8 +194,8 @@
       "region": "Americas",
       "start": null,
       "end": null,
-      "timingNote": "Exact dates are not stated on the page; see the Key Dates section.",
-      "summary": "The Pediatric Academic Societies website hosts its 2027 meeting page, with sections for program, abstracts, workshops, registration and key dates.",
+      "timingNote": "Dates not stated on page",
+      "summary": "The Pediatric Academic Societies 2027 meeting page lists registration, program, abstracts and workshops, but gives no dates or location.",
       "topics": [
         "Neonatology",
         "Infection & Vaccines",

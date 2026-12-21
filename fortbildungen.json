@@ -1,149 +1,6 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "items": [
-    {
-      "id": "14-interdisziplin-re-tagung-ber-sprachentwicklungsst-rungen-ises-14",
-      "title": "14. Interdisziplinäre Tagung über Sprachentwicklungsstörungen (ISES 14)",
-      "organizer": "DGKJ event calendar",
-      "city": "Gießen",
-      "format": "Congress",
-      "start": "2026-11-13",
-      "end": "2026-11-14",
-      "note": null,
-      "summary": "14th interdisciplinary conference on speech and language development disorders, held in Gießen.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/14-interdisziplinaere-tagung-ueber-sprachentwicklungsstoerungen-ises-14",
-      "state": "Hessen"
-    },
-    {
-      "id": "2026-pals-provider-kurse-aha-skillqube-gmbh",
-      "title": "2026: PALS Provider Kurse (AHA) SKILLQUBE GmbH",
-      "organizer": "DGKJ event calendar",
-      "city": "Rauenberg",
-      "format": "Course",
-      "start": "2026-11-13",
-      "end": "2026-11-14",
-      "note": null,
-      "summary": "AHA Pediatric Advanced Life Support Provider course offered by SKILLQUBE GmbH in Rauenberg.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/pals-provider-kurs-aha-skillqube-gmbh-3",
-      "state": null
-    },
-    {
-      "id": "jahrestagung-der-ag-p-diatrische-allergologie-und-pneumologie-s-d-agpas",
-      "title": "Jahrestagung der AG pädiatrische Allergologie und Pneumologie Süd (AGPAS)",
-      "organizer": "DGKJ event calendar",
-      "city": "Wien",
-      "format": "Congress",
-      "start": "2026-11-13",
-      "end": "2026-11-14",
-      "note": null,
-      "summary": "Annual meeting of the AGPAS working group on paediatric allergology and pneumology, held in Vienna.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/jahrestagung-der-ag-paediatrische-allergologie-und-pneumologie-sued-agpas",
-      "state": null
-    },
-    {
-      "id": "kindersportmedizin",
-      "title": "Kindersportmedizin",
-      "organizer": "DGKJ event calendar",
-      "city": "Bonn",
-      "format": "Congress",
-      "start": "2026-11-13",
-      "end": "2026-11-14",
-      "note": null,
-      "summary": "Event on paediatric sports medicine taking place in Bonn.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/kindersportmedizin",
-      "state": "Nordrhein"
-    },
-    {
-      "id": "2026-pals-refresher-kurse-aha-skillqube-gmbh",
-      "title": "2026: PALS Refresher Kurse (AHA) SKILLQUBE GmbH",
-      "organizer": "DGKJ event calendar",
-      "city": "Rauenberg",
-      "format": "Course",
-      "start": "2026-11-14",
-      "end": "2026-11-14",
-      "note": null,
-      "summary": "AHA Pediatric Advanced Life Support refresher course offered by SKILLQUBE GmbH in Rauenberg.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/pals-refresher-kurs-aha-skillqube-gmbh-3",
-      "state": null
-    },
-    {
-      "id": "frakturensonographie-im-wachstumsalter-strukturierte-fortbildung-zum-erwerb-der-fachlichen-bef-higung",
-      "title": "Frakturensonographie im Wachstumsalter - Strukturierte Fortbildung zum Erwerb der fachlichen Befähigung",
-      "organizer": "DGKJ event calendar",
-      "city": "Bielefeld",
-      "format": "Course",
-      "start": "2026-11-14",
-      "end": "2026-11-14",
-      "note": null,
-      "summary": "Structured training in fracture sonography in the growing age, leading to certified professional competence, held in Bielefeld.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/frakturensonographie-im-wachstumsalter-strukturierte-fortbildung-zum-erwerb-der-fachlichen-befaehigung",
-      "state": "Westfalen-Lippe"
-    },
-    {
-      "id": "prim-re-und-sekund-re-immundefekte-im-fokus-leitlinien-praxis-und-therapie",
-      "title": "Primäre und Sekundäre Immundefekte im Fokus – Leitlinien, Praxis und Therapie",
-      "organizer": "DGKJ event calendar",
-      "city": "Leipzig",
-      "format": "Course",
-      "start": "2026-11-14",
-      "end": "2026-11-14",
-      "note": null,
-      "summary": "Event on primary and secondary immunodeficiencies covering guidelines, practice and therapy, held in Leipzig.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/primaere-und-sekundaere-immundefekte-im-fokus-leitlinien-praxis-und-therapie",
-      "state": "Sachsen"
-    },
-    {
-      "id": "3-tage-fortbildungskurs-p-diatrische-intensivmedizin-f-r-gesundheits-und-kinderkrankenpflege",
-      "title": "3-Tage-Fortbildungskurs Pädiatrische Intensivmedizin für Gesundheits- und Kinderkrankenpflege",
-      "organizer": "DGKJ event calendar",
-      "city": "Schwäbisch Gmünd",
-      "format": "Course",
-      "start": "2026-11-15",
-      "end": "2026-11-18",
-      "note": null,
-      "summary": "Three-day continuing education course on paediatric intensive care for health and paediatric nursing staff in Schwäbisch Gmünd.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/3-tage-fortbildungskurs-paediatrische-intensivmedizin-fuer-gesundheits-und-kinderkrankenpflege",
-      "state": null
-    },
-    {
-      "id": "6-tage-fortbildungskurs-p-diatrische-intensivmedizin-f-r-fach-und-ober-rztinnen-und-rzte",
-      "title": "6-Tage-Fortbildungskurs Pädiatrische Intensivmedizin für Fach- und Oberärztinnen und -ärzte",
-      "organizer": "DGKJ event calendar",
-      "city": "Schwäbisch Gmünd",
-      "format": "Course",
-      "start": "2026-11-15",
-      "end": "2026-11-20",
-      "note": null,
-      "summary": "Six-day paediatric intensive care course for specialist and senior physicians held in Schwäbisch Gmünd.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/6-tage-fortbildungskurspaediatrische-intensivmedizin-fuer-fach-und-oberaerzte",
-      "state": null
-    },
-    {
-      "id": "nrp-provider-kurs-aha-skillqube-gmbh",
-      "title": "NRP Provider Kurs (AHA) SKILLQUBE GmbH",
-      "organizer": "SKILLQUBE GmbH",
-      "city": "Rauenberg",
-      "format": "Course",
-      "start": "2026-11-15",
-      "end": "2026-11-15",
-      "note": null,
-      "summary": "NRP Provider course (AHA) offered by SKILLQUBE GmbH on 15 November 2026 in Rauenberg.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/nrp-provider-kursaha-skillqube-gmbh-2",
-      "state": null
-    },
-    {
-      "id": "ebp-eap-exam",
-      "title": "EBP-EAP Exam",
-      "organizer": "DGKJ event calendar",
-      "city": "",
-      "format": "Exam",
-      "start": "2026-11-17",
-      "end": "2026-11-17",
-      "note": null,
-      "summary": "Online EBP-EAP examination taking place on 17 November 2026.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/ebp-eap-exam",
-      "state": null
-    },
     {
       "id": "dgkj-jahrestagung-kongress-f-r-kinder-und-jugendmedizin-2026",
       "title": "DGKJ-Jahrestagung / Kongress für Kinder- und Jugendmedizin 2026",
@@ -182,32 +39,6 @@
       "summary": "11th annual conference of the International Neonatology Association held in Amsterdam.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/11th-annual-conference-of-the-international-neonatology-association",
       "state": null
-    },
-    {
-      "id": "journal-club-adipositas-folge-22",
-      "title": "Journal Club Adipositas - Folge 22",
-      "organizer": "DGKJ event calendar",
-      "city": "",
-      "format": "Online",
-      "start": "2026-11-19",
-      "end": "2026-11-19",
-      "note": null,
-      "summary": "Online Journal Club Adipositas, episode 22, held on 19 November 2026.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/journal-club-adipositas-folge-22",
-      "state": null
-    },
-    {
-      "id": "traumatage-2026-fr-heste-psychische-traumatisierung-eine-verkannte-wirklichkeit",
-      "title": "TraumaTage 2026 – Früheste psychische Traumatisierung – eine verkannte Wirklichkeit?",
-      "organizer": "DGKJ event calendar",
-      "city": "Hamburg",
-      "format": "Congress",
-      "start": "2026-11-19",
-      "end": "2026-11-19",
-      "note": null,
-      "summary": "TraumaTage 2026 event in Hamburg on early psychological traumatisation as an overlooked reality.",
-      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/traumatage-2026-frueheste-psychische-traumatisierung-eine-verkannte-wirklichkeit",
-      "state": "Hamburg"
     },
     {
       "id": "10-jenaer-forum-p-diatrie",
@@ -613,6 +444,19 @@
       "state": "Nordrhein"
     },
     {
+      "id": "journal-club-adipositas-folge-24",
+      "title": "Journal Club Adipositas - Folge 24",
+      "organizer": "DGKJ event calendar",
+      "city": "",
+      "format": "Online",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "note": null,
+      "summary": "Online-Fortbildung des Journal Clubs Adipositas, Folge 24, mit Diskussion aktueller Studien zur Adipositas im Kindes- und Jugendalter.",
+      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/journal-club-adipositas-folge-24",
+      "state": null
+    },
+    {
       "id": "dgkj-fallseminare-p-diatrische-ern-hrungsmedizin-modul-3",
       "title": "DGKJ Fallseminare pädiatrische Ernährungsmedizin - Modul 3",
       "organizer": "DGKJ event calendar",
@@ -621,7 +465,7 @@
       "start": "2027-01-08",
       "end": "2027-01-09",
       "note": null,
-      "summary": "Dritter Modul der DGKJ-Fallseminare zur pädiatrischen Ernährungsmedizin mit Fallbesprechungen.",
+      "summary": "Dreitägiges Fallseminar der DGKJ zur pädiatrischen Ernährungsmedizin, Modul 3, mit Fallbearbeitung in Berlin.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/dgkj-fallseminare-paediatrische-ernaehrungsmedizin-modul-3",
       "state": "Berlin"
     },
@@ -634,7 +478,7 @@
       "start": "2027-01-15",
       "end": "2027-01-15",
       "note": null,
-      "summary": "Online-Webinar zur Single-cut Full-length Scissors Frenotomy bei Zungenbändchenverkürzung.",
+      "summary": "Online-Webinar zur Single-cut Full-length Scissors Frenotomy (SFSF) bei Zungenbändchen, auf Englisch.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/webinar-single-cut-full-length-scissors-frenotomy-sfsf-for-tongue-tie",
       "state": null
     },
@@ -647,7 +491,7 @@
       "start": "2027-01-16",
       "end": "2027-01-16",
       "note": null,
-      "summary": "Auffrischungskurs zu PALS nach den Richtlinien der American Heart Association.",
+      "summary": "Refresher-Kurs zum Pädiatrischen Advanced Life Support (PALS) nach AHA-Standard in Hamburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/pals-refresher-kurs-der-aha",
       "state": "Hamburg"
     },
@@ -660,20 +504,20 @@
       "start": "2027-01-21",
       "end": "2027-01-21",
       "note": null,
-      "summary": "Online-Fortbildungsreihe der Jungen Neuropädiatrie zum Thema Neurophysiologie, am 21.01.2027.",
+      "summary": "Online-Fortbildung der Jungen Neuropädiatrie zum Thema Neurophysiologie in der Kinder- und Jugendmedizin.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/fortbildungsreihe-der-jungen-neuropaediatrie-neurophysiologie",
       "state": null
     },
     {
       "id": "36-jahrestagung-der-mitteldeutschen-arbeitsgemeinschaft-f-r-p-diatrische-endokrinologie-mape",
       "title": "36. Jahrestagung der Mitteldeutschen Arbeitsgemeinschaft für Pädiatrische Endokrinologie (MAPE)",
-      "organizer": "DGKJ event calendar",
+      "organizer": "Mitteldeutsche Arbeitsgemeinschaft für Pädiatrische Endokrinologie (MAPE)",
       "city": "Chemnitz",
       "format": "Congress",
       "start": "2027-01-22",
       "end": "2027-01-23",
       "note": null,
-      "summary": "36. Jahrestagung der MAPE zur pädiatrischen Endokrinologie in Chemnitz, 22. bis 23. Januar 2027.",
+      "summary": "Jahrestagung der Mitteldeutschen Arbeitsgemeinschaft für Pädiatrische Endokrinologie mit Fachvorträgen zur pädiatrischen Endokrinologie.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/36-jahrestagung-der-mitteldeutschen-arbeitsgemeinschaft-fuer-paediatrische-endokrinologie-mape",
       "state": "Sachsen"
     },
@@ -686,7 +530,7 @@
       "start": "2027-01-23",
       "end": "2027-01-24",
       "note": null,
-      "summary": "PALS-Provider-Kurs der AHA zur pädiatrischen erweiterten Reanimation in Würzburg, 23. bis 24. Januar 2027.",
+      "summary": "PALS-Provider-Kurs der AHA zur pädiatrischen Reanimation und Versorgung kritisch kranker Kinder in Würzburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/aha-pediatric-advanced-life-support-pals-provider-kurs-8",
       "state": "Bayern"
     },
@@ -694,25 +538,25 @@
       "id": "59-p-diatrischer-fortbildungskurs-obergurgl",
       "title": "59. Pädiatrischer Fortbildungskurs Obergurgl",
       "organizer": "DGKJ event calendar",
-      "city": "Obergurgl (AT)",
+      "city": "Obergurgl",
       "format": "Course",
       "start": "2027-01-24",
       "end": "2027-01-29",
       "note": null,
-      "summary": "Pädiatrischer Fortbildungskurs in Obergurgl (Österreich), 24. bis 29. Januar 2027.",
+      "summary": "Pädiatrischer Fortbildungskurs in Obergurgl (Österreich) mit Fortbildungsinhalten für Kinder- und Jugendärzte.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/59-paediatrischer-fortbildungskurs-obergurgl",
       "state": null
     },
     {
       "id": "35-fachtagung-chronisches-darmversagen-hpe-workshop-der-gpge-akademie",
       "title": "35. Fachtagung chronisches Darmversagen (HPE Workshop) der GPGE Akademie",
-      "organizer": "DGKJ event calendar",
+      "organizer": "GPGE Akademie",
       "city": "Frankfurt am Main",
       "format": "Congress",
       "start": "2027-01-28",
       "end": "2027-01-29",
       "note": null,
-      "summary": "35. Fachtagung zum chronischen Darmversagen mit HPE-Workshop der GPGE Akademie in Frankfurt am Main, 28. bis 29. Januar 2027.",
+      "summary": "Fachtagung zum chronischen Darmversagen mit HPE-Workshop, veranstaltet von der GPGE Akademie in Frankfurt am Main.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/35-fachtagung-chronisches-darmversagen-hpe-workshop-der-gpge-akademie",
       "state": "Hessen"
     },
@@ -725,7 +569,7 @@
       "start": "2027-01-30",
       "end": "2027-01-30",
       "note": null,
-      "summary": "Online-Seminar „Pädiatrie am Samstag“ am 30. Januar 2027.",
+      "summary": "Online-Seminar „Pädiatrie am Samstag“ mit pädiatrischen Fortbildungsinhalten.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/paediatrie-am-samstag-online-seminar",
       "state": null
     },
@@ -738,7 +582,7 @@
       "start": "2027-02-02",
       "end": "2027-02-02",
       "note": null,
-      "summary": "Online-Veranstaltung „Startklar mit der DGKJ“ zur Weiterbildungszeit in Kinder- und Jugendmedizin am 02.02.2027.",
+      "summary": "Online-Veranstaltung zur Weiterbildungszeit in der Kinder- und Jugendmedizin für angehende Fachärztinnen und Fachärzte.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/startklar-mit-der-dgkj-weiterbildungszeit-kinder-und-jugendmedizin-8",
       "state": null
     },
@@ -764,7 +608,7 @@
       "start": "2027-02-13",
       "end": "2027-02-13",
       "note": null,
-      "summary": "Zertifikatskurs Fraktursonografie zu den Leitlinien in Duisburg am 13.02.2027.",
+      "summary": "Zertifikatskurs zur Fraktursonografie im Rahmen der Leitlinien, stattfindend in Duisburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/leitlinien-zertifikatskurs-fraktursonografie",
       "state": "Nordrhein"
     },
@@ -777,7 +621,7 @@
       "start": "2027-02-16",
       "end": "2027-02-16",
       "note": null,
-      "summary": "Online-Fortbildung zur EoE-Diagnostik mit Schwerpunkt Eosinophile und Ernährung bei Erkrankungen der Darm-Hirn-Interaktion.",
+      "summary": "Online-Fortbildung zur EoE-Diagnostik mit Schwerpunkt Eosinophile und Ernährung bei Darm-Hirn-Interaktions-Erkrankungen.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/eureos-eoe-diagnostik-update-eosinophile-im-fokus-ernaehrung-bei-erkrankungen-der-darm-hirn-interaktion",
       "state": null
     },
@@ -790,8 +634,34 @@
       "start": "2027-02-18",
       "end": "2027-02-19",
       "note": null,
-      "summary": "Online-Fallseminar Modul 4 der Reihe zur pädiatrischen Ernährungsmedizin.",
+      "summary": "Online-Fallseminar zur pädiatrischen Ernährungsmedizin, Modul 4, an zwei Tagen im Februar 2027.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/dgkj-fallseminare-paediatrische-ernaehrungsmedizin-modul-4",
+      "state": null
+    },
+    {
+      "id": "journal-club-adipositas-folge-25",
+      "title": "Journal Club Adipositas - Folge 25",
+      "organizer": "DGKJ event calendar",
+      "city": "",
+      "format": "Online",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "note": null,
+      "summary": "Online-Veranstaltung des Journal Clubs Adipositas, Folge 25, am 18. Februar 2027.",
+      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/journal-club-adipositas-folge-25",
+      "state": null
+    },
+    {
+      "id": "allergenimmuntherapie-zwischen-wissenschaftlicher-evidenz-und-versorgungsrealit-t",
+      "title": "Allergenimmuntherapie - Zwischen wissenschaftlicher Evidenz und Versorgungsrealität",
+      "organizer": "DGKJ event calendar",
+      "city": "",
+      "format": "Online",
+      "start": "2027-02-24",
+      "end": "2027-02-24",
+      "note": null,
+      "summary": "Online-Veranstaltung zur Allergenimmuntherapie zwischen wissenschaftlicher Evidenz und Versorgungsrealität am 24. Februar 2027.",
+      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/allergenimmuntherapie-zwischen-wissenschaftlicher-evidenz-und-versorgungsrealitaet",
       "state": null
     },
     {
@@ -803,7 +673,7 @@
       "start": "2027-02-24",
       "end": "2027-02-24",
       "note": null,
-      "summary": "Online-Fortbildung zum EKG im Kindesalter.",
+      "summary": "Online-Fortbildung zum EKG im Kindesalter am 24. Februar 2027.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/ekg-im-kindesalter-4",
       "state": null
     },
@@ -816,7 +686,7 @@
       "start": "2027-02-25",
       "end": "2027-02-28",
       "note": null,
-      "summary": "Kurs zu Echokardiographie, Sonographie und Dopplersonographie in Neonatologie und pädiatrischer Intensivmedizin.",
+      "summary": "Kurs zu Echokardiographie, Sonographie und Dopplersonographie in Neonatologie und pädiatrischer Intensivmedizin in Landshut.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/echokardiographie-sonographie-und-dopplersonographie-in-der-neonatologie-und-paediatrischen-intensivmedizin-1",
       "state": "Bayern"
     },
@@ -829,7 +699,7 @@
       "start": "2027-02-25",
       "end": "2027-02-28",
       "note": null,
-      "summary": "Blockkurs zur psychosomatischen Grundversorgung für Kinder- und Jugendärzte in Weiterbildung oder als Fachärzte.",
+      "summary": "Blockkurs zur psychosomatischen Grundversorgung für Kinder- und Jugendärzte in Weiterbildung oder als Fachärzte in Benediktbeuern.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/psychosomatische-grundversorgung-in-blockform-fuer-kinder-und-jugendaerzte-in-weiterbildung-oder-als-bereits-fachaerzte",
       "state": null
     },
@@ -842,7 +712,7 @@
       "start": "2027-02-26",
       "end": "2027-02-27",
       "note": null,
-      "summary": "Seminar-Repetitorium der DGKJ in Potsdam zur Vorbereitung auf die Facharztprüfung.",
+      "summary": "Seminar-Repetitorium der DGKJ in Potsdam an zwei Tagen im Februar 2027.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/dgkj-seminar-repetitorium",
       "state": "Brandenburg"
     },
@@ -855,7 +725,7 @@
       "start": "2027-03-03",
       "end": "2027-03-03",
       "note": null,
-      "summary": "Update-Kurs zur Sonographie der Säuglingshüfte nach Graf in Herne.",
+      "summary": "Update-Kurs zur Sonographie der Säuglingshüfte nach Graf in Herne am 3. März 2027.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/sonographie-der-saeuglingshuefte-nach-graf-update-2027",
       "state": "Westfalen-Lippe"
     },
@@ -864,11 +734,11 @@
       "title": "DGKJ-Netzwerk: Forum Nachwuchsforschende",
       "organizer": "DGKJ event calendar",
       "city": "Berlin",
-      "format": "Course",
+      "format": "Congress",
       "start": "2027-03-04",
       "end": "2027-03-05",
       "note": null,
-      "summary": "Forum des DGKJ-Netzwerks für Nachwuchsforschende in Berlin.",
+      "summary": "Forum für Nachwuchsforschende im Netzwerk der DGKJ, das am 4. und 5. März 2027 in Berlin stattfindet.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/dgkj-netzwerk-forum-nachwuchsforschende",
       "state": "Berlin"
     },
@@ -881,7 +751,7 @@
       "start": "2027-03-05",
       "end": "2027-03-07",
       "note": null,
-      "summary": "Kongress zu Notfallmedizin in der Kinder- und Jugendmedizin an drei Tagen in Travenbrück.",
+      "summary": "Fortbildungsveranstaltung zu Notfallmedizin in Travenbrück vom 5. bis 7. März 2027.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/2-nuetschauer-notfalltage-2027",
       "state": null
     },
@@ -894,7 +764,7 @@
       "start": "2027-03-06",
       "end": "2027-03-06",
       "note": null,
-      "summary": "Eintägiges Symposium zu Schluckstörungen (Dysphagie) im Kindes- und Jugendalter in Meerbusch.",
+      "summary": "Symposium zur Dysphagie im Kindes- und Jugendalter am 6. März 2027 in Meerbusch.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/symposium-dysphagie-im-kindes-und-jugendalter",
       "state": null
     },
@@ -907,7 +777,7 @@
       "start": "2027-03-12",
       "end": "2027-03-14",
       "note": null,
-      "summary": "Kongress für Assistent*innen in der Kinder- und Jugendmedizin an drei Tagen in Nürnberg.",
+      "summary": "Kongress für Assistent*innen in der Kinder- und Jugendmedizin vom 12. bis 14. März 2027 in Nürnberg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/bvkj-assistentinnen-kongress-2027",
       "state": "Bayern"
     },
@@ -920,9 +790,22 @@
       "start": "2027-03-13",
       "end": "2027-03-13",
       "note": null,
-      "summary": "Einführungskurs zur neonatologisch durchgeführten Echokardiografie (NPE) am 13. März 2027 in Dresden.",
+      "summary": "Einführungskurs in die neonatologisch durchgeführte Echokardiografie (NPE) am 13. März 2027 in Dresden.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/introduction-course-neonatologist-performed-echocardiography-npe",
       "state": "Sachsen"
+    },
+    {
+      "id": "journal-club-adipositas-folge-26",
+      "title": "Journal Club Adipositas - Folge 26",
+      "organizer": "DGKJ event calendar",
+      "city": "",
+      "format": "Online",
+      "start": "2027-03-18",
+      "end": "2027-03-18",
+      "note": null,
+      "summary": "Online-Journal-Club zum Thema Adipositas in Folge 26 am 18. März 2027.",
+      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/journal-club-adipositas-folge-26",
+      "state": null
     },
     {
       "id": "dgkj-fallseminare-p-diatrische-ern-hrungsmedizin-modul-5",
@@ -933,7 +816,7 @@
       "start": "2027-03-19",
       "end": "2027-03-20",
       "note": null,
-      "summary": "Fallseminar Modul 5 zur pädiatrischen Ernährungsmedizin an zwei Tagen in Berlin.",
+      "summary": "Fallseminar zur pädiatrischen Ernährungsmedizin, Modul 5, am 19. und 20. März 2027 in Berlin.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/dgkj-fallseminare-paediatrische-ernaehrungsmedizin-modul-5",
       "state": "Berlin"
     },
@@ -946,7 +829,7 @@
       "start": "2027-04-05",
       "end": "2027-04-07",
       "note": null,
-      "summary": "Kongress mit Fortbildungsangebot für (angehende) Kinder- und Jugendärztinnen und -ärzte in München vom 5. bis 7. April 2027.",
+      "summary": "Kongress „Best of IPOKRaTES 2027“ in München.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/best-of-ipokrates-2027-munich",
       "state": "Bayern"
     },
@@ -959,7 +842,7 @@
       "start": "2027-04-07",
       "end": "2027-04-10",
       "note": null,
-      "summary": "Jahrestagung der GPGE in Erlangen vom 7. bis 10. April 2027 für Kinder- und Jugendärztinnen und -ärzte.",
+      "summary": "42. Jahrestagung der Gesellschaft für Pädiatrische Gastroenterologie und Ernährung (GPGE) in Erlangen.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/42-jahrestagung-der-gpge-in-erlangen",
       "state": "Bayern"
     },
@@ -972,7 +855,7 @@
       "start": "2027-04-08",
       "end": "2027-04-10",
       "note": null,
-      "summary": "Kongress zu Kinderschmerztherapie und pädiatrischer Palliativversorgung in Recklinghausen vom 8. bis 10. April 2027.",
+      "summary": "6-Länder-Kongress zu Kinderschmerztherapie und pädiatrischer Palliativversorgung als 12. Dattelner Kinderschmerztage.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/12-dattelner-kinderschmerztage-6-laender-kongress-fuer-kinderschmerztherapie-und-paediatrische-palliativversorgung",
       "state": "Westfalen-Lippe"
     },
@@ -985,8 +868,21 @@
       "start": "2027-04-08",
       "end": "2027-04-10",
       "note": null,
-      "summary": "Basiskurs zur flexiblen endoskopischen Evaluation des Schluckaktes in Meerbusch vom 8. bis 10. April 2027.",
+      "summary": "Basiskurs zur flexiblen endoskopischen Evaluation des Schluckaktes (FEES) in Meerbusch.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/fees-basiskurs-flexible-endoskopische-evaluation-des-schluckaktes",
+      "state": null
+    },
+    {
+      "id": "journal-club-adipositas-folge-27",
+      "title": "Journal Club Adipositas - Folge 27",
+      "organizer": "DGKJ event calendar",
+      "city": "",
+      "format": "Online",
+      "start": "2027-04-08",
+      "end": "2027-04-08",
+      "note": null,
+      "summary": "27. Folge des Journal Club Adipositas als Online-Veranstaltung.",
+      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/journal-club-adipositas-folge-27",
       "state": null
     },
     {
@@ -998,7 +894,7 @@
       "start": "2027-04-08",
       "end": "2027-04-17",
       "note": null,
-      "summary": "Kurs zu Diagnostik und Therapie der Schlafapnoe gemäß MVV-Richtlinie des G-BA, Veranstaltungsort Berlin und online, April 2027.",
+      "summary": "Kurs zu Diagnostik und Therapie der Schlafapnoe gemäß MVV-Richtlinie des G-BA, in Berlin und online.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/kurs-zur-diagnostik-und-therapie-der-schlafapnoe-gem-der-mvv-richtlinie-des-g-ba",
       "state": "Berlin"
     },
@@ -1024,7 +920,7 @@
       "start": "2027-04-15",
       "end": "2027-04-17",
       "note": null,
-      "summary": "Symposium zur Kinder- und Jugendgynäkologie in Berlin vom 15. bis 17. April 2027.",
+      "summary": "15. Berliner Symposium für Kinder- und Jugendgynäkologie in Berlin.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/15-berliner-symposium-fuer-kinder-und-jugendgynaekologie",
       "state": "Berlin"
     },
@@ -1037,7 +933,7 @@
       "start": "2027-04-21",
       "end": "2027-04-24",
       "note": null,
-      "summary": "Kongress zum frühkindlichen Trauma in Heidelberg vom 21. bis 24. April 2027.",
+      "summary": "Dritter Kongress zum Thema frühkindliches Trauma, der vom 21. bis 24. April 2027 in Heidelberg stattfindet.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/3-kongress-fruehkindliches-trauma-trotz-allem-wachsen",
       "state": "Baden-Württemberg"
     },
@@ -1050,7 +946,7 @@
       "start": "2027-04-22",
       "end": "2027-04-22",
       "note": null,
-      "summary": "Jahrestagung der Arbeitsgemeinschaft Pädiatrische Immunologie e.V. in Hannover am 22. April 2027.",
+      "summary": "Jahrestagung der Arbeitsgemeinschaft Pädiatrische Immunologie am 22. April 2027 in Hannover.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/api-jahrestagung-arbeitsgemeinschaft-paediatrische-immunologie-ev",
       "state": "Niedersachsen"
     },
@@ -1076,7 +972,7 @@
       "start": "2027-04-24",
       "end": "2027-04-24",
       "note": null,
-      "summary": "Fortbildungsforum zu Kinderallergologie und Kinderdermatologie in Düsseldorf am 24.04.2027.",
+      "summary": "Achtes Düsseldorfer Forum für Kinderallergologie und Kinderdermatologie am 24. April 2027 in Düsseldorf.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/8-duesseldorfer-forum-fuer-kinderallergologie-und-kinderdermatologie",
       "state": "Nordrhein"
     },
@@ -1089,9 +985,22 @@
       "start": "2027-04-29",
       "end": "2027-04-30",
       "note": null,
-      "summary": "Klinik Gipfel Pädiatrie in Osnabrück zu Spezialisierung und Finanzierung der Kinderkliniken, 29.–30.04.2027.",
+      "summary": "Klinik Gipfel zur Pädiatrie vom 29. bis 30. April 2027 in Osnabrück.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/klinik-gipfel-paediatrie-spezialisiert-unterfinanziert-unverzichtbar",
       "state": "Niedersachsen"
+    },
+    {
+      "id": "journal-club-adipositas-folge-28",
+      "title": "Journal Club Adipositas - Folge 28",
+      "organizer": "DGKJ event calendar",
+      "city": "",
+      "format": "Online",
+      "start": "2027-05-05",
+      "end": "2027-05-05",
+      "note": null,
+      "summary": "Folge 28 des Journal Club Adipositas am 5. Mai 2027 als Online-Veranstaltung.",
+      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/journal-club-adipositas-folge-28",
+      "state": null
     },
     {
       "id": "european-academy-of-paediatrics-eap-congress-2027",
@@ -1102,7 +1011,7 @@
       "start": "2027-05-20",
       "end": "2027-05-23",
       "note": null,
-      "summary": "Internationaler Kongress der European Academy of Paediatrics in Barcelona vom 20. bis 23.05.2027.",
+      "summary": "Kongress der European Academy of Paediatrics vom 20. bis 23. Mai 2027 in Barcelona.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/european-academy-of-paediatrics-eap-congress-2027",
       "state": null
     },
@@ -1115,7 +1024,7 @@
       "start": "2027-05-24",
       "end": "2027-05-27",
       "note": null,
-      "summary": "Fortgeschrittenenkurs zur Prechtl General Movement Assessment in Berlin vom 24. bis 27.05.2027.",
+      "summary": "Advanced Course zur Prechtl General Movement Assessment vom 24. bis 27. Mai 2027 in Berlin.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/advanced-course-the-prechtl-general-movement-assessment",
       "state": "Berlin"
     },
@@ -1128,7 +1037,7 @@
       "start": "2027-05-24",
       "end": "2027-05-27",
       "note": null,
-      "summary": "Grundkurs zur Prechtl General Movement Assessment in Berlin vom 24. bis 27.05.2027.",
+      "summary": "Basic Course zur Prechtl General Movement Assessment vom 24. bis 27. Mai 2027 in Berlin.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/basic-course-the-prechtl-general-movement-assessment-1",
       "state": "Berlin"
     },
@@ -1141,7 +1050,7 @@
       "start": "2027-05-28",
       "end": "2027-05-29",
       "note": null,
-      "summary": "Grundkurs zur Sonographie von zentralem Nervensystem und Wirbelsäule in Hamburg vom 28. bis 29.05.2027.",
+      "summary": "Grundkurs zur Sonographie des zentralen Nervensystems und der Wirbelsäule vom 28. bis 29. Mai 2027 in Hamburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/grundkurs-der-sonographie-des-zentralen-nervensystems-und-der-wirbelsaeule",
       "state": "Hamburg"
     },
@@ -1154,7 +1063,7 @@
       "start": "2027-05-31",
       "end": "2027-06-04",
       "note": null,
-      "summary": "Jahrestagung der European Society of Paediatric Infectious Diseases in Berlin vom 31.05. bis 04.06.2027.",
+      "summary": "Jahrestagung der European Society of Paediatric Infectious Diseases (ESPID) zu pädiatrischen Infektionskrankheiten in Berlin.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/45th-annual-meeting-of-the-european-society-of-paediatric-infectious-diseases-espid",
       "state": "Berlin"
     },
@@ -1167,7 +1076,7 @@
       "start": "2027-05-31",
       "end": "2027-06-03",
       "note": null,
-      "summary": "Internationaler Kurs zu neonataler Hämodynamik und POCUS in Göteborg vom 31.05. bis 03.06.2027.",
+      "summary": "Internationaler Kurs zu neonataler Hämodynamik und Point-of-Care-Ultraschall (POCUS) in Göteborg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/gothenburg-2027-neonatal-hemodynamics-pocus-7th-international-course",
       "state": null
     },
@@ -1180,7 +1089,7 @@
       "start": "2027-06-03",
       "end": "2027-06-05",
       "note": null,
-      "summary": "Sommerschule zur pädiatrischen Hämostaseologie in Oberursel vom 03. bis 05.06.2027.",
+      "summary": "Sommerschule zur pädiatrischen Hämostaseologie in Oberursel.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/5-paediatric-haemostasis-summerschool-2027",
       "state": null
     },
@@ -1193,7 +1102,7 @@
       "start": "2027-06-05",
       "end": "2027-06-05",
       "note": null,
-      "summary": "Praxisorientierter Kurs zur Neugeborenenversorgung in Würzburg am 05.06.2027.",
+      "summary": "Praxisorientierter Kurs zur Versorgung von Neugeborenen in Würzburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/neugeborenenversorgung-praxisorientierter-kurs",
       "state": "Bayern"
     },
@@ -1206,7 +1115,7 @@
       "start": "2027-06-06",
       "end": "2027-06-06",
       "note": null,
-      "summary": "PALS-Instructor-Kurs der AHA für pädiatrische Reanimation in Würzburg am 06.06.2027.",
+      "summary": "Instructor-Kurs zu Pediatric Advanced Life Support (PALS) der AHA in Würzburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/aha-pediatric-advanced-life-support-pals-instructor-kurs",
       "state": "Bayern"
     },
@@ -1219,8 +1128,21 @@
       "start": "2027-06-17",
       "end": "2027-06-21",
       "note": null,
-      "summary": "Internationaler Kongress der Gesellschaft für pädiatrische Atemwegserkrankungen in Rotterdam vom 17. bis 21.06.2027.",
+      "summary": "Internationaler Kongress der Gesellschaft für pädiatrische Atemwegserkrankungen (INSPiRED) in Rotterdam.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/5th-congress-of-international-society-of-paediatric-respiratory-diseases-inspired-2027",
+      "state": null
+    },
+    {
+      "id": "journal-club-adipositas-folge-29",
+      "title": "Journal Club Adipositas - Folge 29",
+      "organizer": "DGKJ event calendar",
+      "city": "",
+      "format": "Online",
+      "start": "2027-06-17",
+      "end": "2027-06-17",
+      "note": null,
+      "summary": "Online-Veranstaltung des Journal Clubs Adipositas, Folge 29, zu aktuellen Studien.",
+      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/journal-club-adipositas-folge-29",
       "state": null
     },
     {
@@ -1232,7 +1154,7 @@
       "start": "2027-06-17",
       "end": "2027-06-18",
       "note": null,
-      "summary": "Repetitorium zur Vorbereitung auf die Facharztprüfung in Magdeburg vom 17. bis 18.06.2027.",
+      "summary": "Repetitorium zur Vorbereitung auf die Facharztprüfung in Magdeburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/vorbereitungsseminar-facharztpruefung-repetitorium",
       "state": "Sachsen-Anhalt"
     },
@@ -1258,7 +1180,7 @@
       "start": "2027-06-18",
       "end": "2027-06-20",
       "note": null,
-      "summary": "Jahrestagung der GTP zu tropischer Kinderheilkunde und internationaler Kindergesundheit in Rostock vom 18. bis 20.06.2027.",
+      "summary": "Jahrestagung der German Society of Tropical Paediatrics & International Child Health (GTP) in Rostock.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/german-society-of-tropical-paediatrics-international-child-health-gtp-jahrestagung",
       "state": "Mecklenburg-Vorpommern"
     },
@@ -1271,7 +1193,7 @@
       "start": "2027-06-18",
       "end": "2027-06-19",
       "note": null,
-      "summary": "Jahrestagung der MGKJ e.V. für Kinder- und Jugendmedizin und Kinderchirurgie in Magdeburg vom 18. bis 19.06.2027.",
+      "summary": "Jahrestagung der Mitteldeutschen Gesellschaft für Kinder- und Jugendmedizin und Kinderchirurgie in Magdeburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/jahrestagung-der-mitteldeutschen-gesellschaft-fuer-kinder-und-jugendmedizin-und-kinderchirurgie-mgkj-ev-2027",
       "state": "Sachsen-Anhalt"
     },
@@ -1284,7 +1206,7 @@
       "start": "2027-06-19",
       "end": "2027-06-20",
       "note": null,
-      "summary": "PALS-Provider-Kurs der AHA zur pädiatrischen Reanimation in Hamburg vom 19. bis 20.06.2027.",
+      "summary": "Zweitägiger PALS-Provider-Kurs der American Heart Association in Hamburg zur pädiatrischen erweiterten Reanimation.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/pals-provider-kurs-aha",
       "state": "Hamburg"
     },
@@ -1297,8 +1219,21 @@
       "start": "2027-06-24",
       "end": "2027-06-27",
       "note": null,
-      "summary": "Internationaler Kongress der Europäischen Gesellschaft für Kinder- und Jugendpsychiatrie in Athen vom 24. bis 27.06.2027.",
+      "summary": "Internationaler Kongress der Europäischen Gesellschaft für Kinder- und Jugendpsychiatrie in Athen.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/22nd-international-congress-of-the-european-society-for-child-and-adolescent-psychiatry",
+      "state": null
+    },
+    {
+      "id": "journal-club-adipositas-folge-30",
+      "title": "Journal Club Adipositas - Folge 30",
+      "organizer": "DGKJ event calendar",
+      "city": "",
+      "format": "Online",
+      "start": "2027-07-08",
+      "end": "2027-07-08",
+      "note": null,
+      "summary": "Online-Journal-Club zum Thema Adipositas im Kindes- und Jugendalter, Folge 30.",
+      "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/journal-club-adipositas-folge-30",
       "state": null
     },
     {
@@ -1310,7 +1245,7 @@
       "start": "2027-09-11",
       "end": "2027-09-12",
       "note": null,
-      "summary": "PALS-Provider-Kurs der AHA zur pädiatrischen Reanimation in Hamburg vom 11. bis 12.09.2027.",
+      "summary": "Zweitägiger PALS-Provider-Kurs der American Heart Association in Hamburg zur pädiatrischen erweiterten Reanimation.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/pals-provider-kurs-der-aha-2",
       "state": "Hamburg"
     },
@@ -1323,7 +1258,7 @@
       "start": "2027-09-13",
       "end": "2027-09-15",
       "note": null,
-      "summary": "Zertifizierter Aufbaukurs zur Basalen Stimulation nach Prof. Dr. Fröhlich in Datteln vom 13. bis 15.09.2027.",
+      "summary": "Zertifizierter Aufbaukurs zur Basalen Stimulation nach Prof. Dr. Fröhlich in Datteln.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/zertifizierter-aufbaukurs-basale-stimulation-nach-prof-dr-froehlichr-bs-2027",
       "state": null
     },
@@ -1336,7 +1271,7 @@
       "start": "2027-09-17",
       "end": "2027-09-17",
       "note": null,
-      "summary": "Online-Zertifikatskurs zur Fraktursonografie im Wachstumsalter am 17.09.2027.",
+      "summary": "Online-Zertifikatskurs zur Fraktursonografie im Wachstumsalter.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/online-zertifikatskurs-fraktursonografie-im-wachstumsalter",
       "state": null
     },
@@ -1349,7 +1284,7 @@
       "start": "2027-09-18",
       "end": "2027-09-18",
       "note": null,
-      "summary": "Online-Kurs zur Aktualisierung der Fachkunde im Strahlenschutz für Ärzte und medizinisches Personal am 18.09.2027.",
+      "summary": "Online-Kurs zur Aktualisierung der Fachkunde im Strahlenschutz für Ärzte, MTA/MTRA, MFA und OP-Personal.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/online-kurs-aktualisierung-fachkunde-strahlenschutz-fuer-aerzte-mtamtra-mfa-und-op-personal-1",
       "state": null
     },
@@ -1362,7 +1297,7 @@
       "start": "2027-09-19",
       "end": "2027-09-19",
       "note": null,
-      "summary": "PALS-Refresher-Kurs der AHA zur pädiatrischen Reanimation und Notfallversorgung am 19.09.2027 in Würzburg.",
+      "summary": "PALS-Refresherkurs der American Heart Association in Würzburg zur pädiatrischen erweiterten Reanimation.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/aha-pediatric-advanced-life-support-pals-refresher-kurs-2",
       "state": "Bayern"
     },
@@ -1375,7 +1310,7 @@
       "start": "2027-09-24",
       "end": "2027-09-25",
       "note": null,
-      "summary": "Workshop zur Lungen- und Notfallsonographie (LUS, FEEL, eFAST) am 24. und 25.09.2027 in Hamburg.",
+      "summary": "Workshop zur Lungen- und Notfallsonographie (LUS, FEEL, eFAST) in Hamburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/lungensonographie-notfallsonographie-lusfeelefast-workshop-1",
       "state": "Hamburg"
     },
@@ -1388,7 +1323,7 @@
       "start": "2027-10-02",
       "end": "2027-10-04",
       "note": null,
-      "summary": "Kongress zu aktuellen Entwicklungen in der Neonatologie vom 02. bis 04.10.2027 in Würzburg.",
+      "summary": "Kongress zu aktuellen Entwicklungen in der Neonatologie in Würzburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/recent-advances-in-neonatal-medicine-ranm",
       "state": "Bayern"
     },
@@ -1401,7 +1336,7 @@
       "start": "2027-10-09",
       "end": "2027-10-09",
       "note": null,
-      "summary": "Online-Intensivkurs zur Röntgenbefundung von Frakturen im Wachstumsalter am 09.10.2027.",
+      "summary": "Online-Intensivkurs zur Röntgenbefundung von Frakturen im Wachstumsalter.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/online-intensivkurs-roentgenbefundung-frakturen-im-wachstumsalter",
       "state": null
     },
@@ -1414,7 +1349,7 @@
       "start": "2027-10-13",
       "end": "2027-10-16",
       "note": null,
-      "summary": "Jahrestagung der DGKJ mit Kongress für Kinder- und Jugendmedizin vom 13. bis 16.10.2027 in Berlin.",
+      "summary": "Jahrestagung der DGKJ mit Kongress für Kinder- und Jugendmedizin in Berlin.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/kongress-fuer-kinder-und-jugendmedizin",
       "state": "Berlin"
     },
@@ -1427,7 +1362,7 @@
       "start": "2027-10-17",
       "end": "2027-10-17",
       "note": null,
-      "summary": "Praxisbegleitung für Kursleitungen der DGP zur Rezertifizierung am 17.10.2027 in Datteln.",
+      "summary": "Praxisbegleitung für Kursleitungen der DGP zur Rezertifizierung in Datteln.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/praxisbegleitung-paediatrie-fuer-kursleitungen-der-dgp-rezertifizierung-pk-2027",
       "state": null
     },
@@ -1440,7 +1375,7 @@
       "start": "2027-10-18",
       "end": "2027-10-19",
       "note": null,
-      "summary": "Kurs zur Begleitung sterbender Kinder, Jugendlicher und ihrer Familien am 18. und 19.10.2027 in Datteln.",
+      "summary": "Kurs zur Begleitung sterbender Kinder, Jugendlicher und ihrer Familien in Datteln.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/sterbende-kinderjugendliche-und-ihre-familien-begleiten-eine-herausforderung-w-st-2027",
       "state": null
     },
@@ -1453,7 +1388,7 @@
       "start": "2027-11-05",
       "end": "2027-11-06",
       "note": null,
-      "summary": "Kurs zur funktionellen Echokardiographie bei Neugeborenen und Kindern vom 05. bis 06.11.2027 in Hamburg.",
+      "summary": "Kurs zur funktionellen Echokardiographie bei Neugeborenen und Kindern in Hamburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/funktionelle-echokardiographie-bei-neugeborenen-und-kindern-2",
       "state": "Hamburg"
     },
@@ -1466,7 +1401,7 @@
       "start": "2027-11-08",
       "end": "2027-11-10",
       "note": null,
-      "summary": "PALS plus-Kurs mit Kindersimulation vom 08. bis 10.11.2027 in Mannheim.",
+      "summary": "PALS plus-Kurs mit Kindersimulation zur Versorgung kranker Kinder in Mannheim.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/palsplus-kurs-mit-kindersimulation",
       "state": "Baden-Württemberg"
     },
@@ -1479,7 +1414,7 @@
       "start": "2027-11-10",
       "end": "2027-11-12",
       "note": null,
-      "summary": "26. Heiner-Brunner-Seminar der GPGE vom 10. bis 12.11.2027 in Leipzig.",
+      "summary": "26. Heiner-Brunner-Seminar der GPGE in Leipzig.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/26-heiner-brunner-seminar-der-gpge",
       "state": "Sachsen"
     },
@@ -1492,7 +1427,7 @@
       "start": "2027-11-12",
       "end": "2027-11-13",
       "note": null,
-      "summary": "Kurs zur funktionellen Echokardiographie für Neonatologen und Intensivmediziner vom 12. bis 13.11.2027 in Aachen.",
+      "summary": "Kurs zur funktionellen Echokardiographie für Neonatologen und Intensivmediziner am 12. und 13.11.2027 in Aachen.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/funktionelle-echokardiographie-fuer-neonatologen-innen-sowie-intensivmediziner-innen-3",
       "state": "Nordrhein"
     },
@@ -1518,14 +1453,14 @@
       "start": "2027-11-22",
       "end": "2027-11-26",
       "note": null,
-      "summary": "Zusatzweiterbildung Spezielle Schmerztherapie bei Kindern und Jugendlichen, ST 2027-28, vom 22. bis 26.11.2027 in Datteln.",
+      "summary": "Zusatzweiterbildung Spezielle Schmerztherapie bei Kindern und Jugendlichen (ST 2027-28) vom 22. bis 26.11.2027 in Datteln.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/zusatzweiterbildung-spezielle-schmerztherapie-bei-kindern-und-jugendlichen-st-2027-28",
       "state": null
     },
     {
       "id": "ja-ped-2027-jahrestagung-der-deutschen-gesellschaft-f-r-p-diatrische-und-adoleszente-endokrinologie-und-diabetologie",
       "title": "JA-PED 2027 | Jahrestagung der Deutschen Gesellschaft für pädiatrische und adoleszente Endokrinologie und Diabetologie",
-      "organizer": "Deutsche Gesellschaft für pädiatrische und adoleszente Endokrinologie und Diabetologie",
+      "organizer": "DGKJ event calendar",
       "city": "Garching",
       "format": "Congress",
       "start": "2027-11-25",
@@ -1544,7 +1479,7 @@
       "start": "2027-12-11",
       "end": "2027-12-11",
       "note": null,
-      "summary": "PALS HeartCode Provider Kurs der AHA am 11.12.2027 in Hamburg.",
+      "summary": "PALS HeartCode Provider Kurs nach AHA am 11.12.2027 in Hamburg.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/pals-heartcode-provider-aha",
       "state": "Hamburg"
     },
@@ -1564,26 +1499,26 @@
     {
       "id": "36-fachtagung-chronisches-darmversagen-der-gpge-akademie-hpe-workshop",
       "title": "36. Fachtagung chronisches Darmversagen der GPGE Akademie (HPE Workshop)",
-      "organizer": "GPGE Akademie",
+      "organizer": "DGKJ event calendar",
       "city": "Frankfurt am Main",
       "format": "Congress",
       "start": "2028-01-27",
       "end": "2028-01-28",
       "note": null,
-      "summary": "Fachtagung zum chronischen Darmversagen mit HPE-Workshop der GPGE Akademie in Frankfurt am Main.",
+      "summary": "36. Fachtagung zum chronischen Darmversagen (HPE Workshop) der GPGE Akademie am 27. und 28.01.2028 in Frankfurt am Main.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/36-fachtagung-chronisches-darmversagen-hpe-workshop-der-gpge-akademie-hpe-workshop",
       "state": "Hessen"
     },
     {
       "id": "43-jahrestagung-der-gesellschaft-f-r-p-diatrische-gastroenterologie-und-ern-hrung-e-v-in-berlin",
       "title": "43. Jahrestagung der Gesellschaft für Pädiatrische Gastroenterologie und Ernährung e.V. in Berlin",
-      "organizer": "Gesellschaft für Pädiatrische Gastroenterologie und Ernährung e.V.",
+      "organizer": "DGKJ event calendar",
       "city": "Berlin",
       "format": "Congress",
       "start": "2028-03-22",
       "end": "2028-03-25",
       "note": null,
-      "summary": "43. Jahrestagung der Gesellschaft für Pädiatrische Gastroenterologie und Ernährung in Berlin.",
+      "summary": "43. Jahrestagung der Gesellschaft für Pädiatrische Gastroenterologie und Ernährung vom 22. bis 25.03.2028 in Berlin.",
       "url": "https://www.dgkj.de/termine/terminkalender/termin/ansicht/43-jahrestagung-der-gesellschaft-fuer-paediatrische-gastroenterologie-und-ernaehrung-ev-in-berlin",
       "state": "Berlin"
     },
@@ -1595,8 +1530,8 @@
       "format": "Online",
       "start": null,
       "end": null,
-      "note": "Termine sind auf der Seite nicht angegeben.",
-      "summary": "Das Online-Repetitorium bietet die Hauptvorträge des beliebten DGKJ-Repetitoriums Pädiatrie als Online-Veranstaltung.",
+      "note": "Termine sind auf der Übersichtsseite nicht angegeben.",
+      "summary": "Die Hauptvorträge des beliebten DGKJ-Repetitoriums Pädiatrie finden online statt.",
       "url": "https://www.dgkj.de/termine/veranstaltungen-fortbildungen-der-dgkj/dgkj-repetitorien/dgkj-online-repetitorium",
       "state": null
     }
