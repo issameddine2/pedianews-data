@@ -1,27 +1,6 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "events": [
-    {
-      "id": "kongress-f-r-kinder-und-jugendmedizin-2026",
-      "name": "Kongress für Kinder- und Jugendmedizin 2026",
-      "organizer": "DGKJ",
-      "city": "Berlin",
-      "region": "Europe",
-      "start": "2026-11-18",
-      "end": "2026-11-21",
-      "timingNote": null,
-      "summary": "The 2026 Congress for Child and Adolescent Medicine takes place at the Estrel in Berlin under the motto \"Gemeinsam in die Zukunft\".",
-      "topics": [
-        "Neonatology",
-        "Infection & Vaccines",
-        "Neurodevelopment",
-        "Respiratory & Allergy",
-        "Nutrition & Endocrine",
-        "Mental Health",
-        "Heart & Oncology"
-      ],
-      "url": "https://dgkj-kongress.de/"
-    },
     {
       "id": "young-investigator-forum",
       "name": "Young Investigator Forum",
@@ -65,7 +44,7 @@
       "start": "2027-01-13",
       "end": "2027-01-16",
       "timingNote": null,
-      "summary": "ESPGHAN GI Winter School in Zagreb, Croatia, running January 13 to 16, 2027, providing paediatric gastroenterology education.",
+      "summary": "ESPGHAN GI Winter School in Zagreb, Croatia, running January 13 to 16, 2027, as an educational course.",
       "topics": [
         "Nutrition & Endocrine"
       ],
@@ -73,14 +52,14 @@
     },
     {
       "id": "monothematic-conference-on-wilson-s-disease-in-children",
-      "name": "Monothematic Conference on Wilson's disease in children",
+      "name": "Monothematic Conference on Wilson's Disease in Children",
       "organizer": "ESPGHAN",
       "city": "Cluj, Romania",
       "region": "Europe",
       "start": "2027-01-28",
       "end": "2027-01-30",
       "timingNote": null,
-      "summary": "ESPGHAN monothematic conference on Wilson's disease in children, held in Cluj, Romania, January 28 to 30, 2027.",
+      "summary": "ESPGHAN monothematic conference on Wilson's disease in children held in Cluj, Romania, January 28 to 30, 2027.",
       "topics": [
         "Nutrition & Endocrine"
       ],
@@ -90,12 +69,12 @@
       "id": "monothematic-on-cystic-fibrosis-and-hepato-bilio-pancreatic-diseases-in-children",
       "name": "Monothematic on Cystic Fibrosis and Hepato-bilio-pancreatic Diseases in Children",
       "organizer": "ESPGHAN",
-      "city": "Woluwé Saint Lambert (Brussels), Belgium",
+      "city": "Woluwé Saint Lambert (Brussels)",
       "region": "Europe",
       "start": "2027-04-15",
       "end": "2027-04-16",
       "timingNote": null,
-      "summary": "ESPGHAN monothematic course on cystic fibrosis and hepato-bilio-pancreatic diseases in children, held in Woluwé Saint Lambert (Brussels), April 15 to 16, 2027.",
+      "summary": "ESPGHAN monothematic course on cystic fibrosis and hepato-bilio-pancreatic diseases in children, held in Brussels, Belgium, April 15 to 16, 2027.",
       "topics": [
         "Respiratory & Allergy",
         "Nutrition & Endocrine"
@@ -111,7 +90,7 @@
       "start": "2027-05-31",
       "end": "2027-06-04",
       "timingNote": null,
-      "summary": "45th Annual Meeting of the European Society for Paediatric Infectious Diseases, held in Berlin and online, bringing together experts in paediatric infectious diseases.",
+      "summary": "The 45th Annual Meeting of the European Society for Paediatric Infectious Diseases, held in Berlin and online, bringing together experts on paediatric infectious diseases.",
       "topics": [
         "Neonatology",
         "Infection & Vaccines",
@@ -152,8 +131,8 @@
       "region": "Europe",
       "start": null,
       "end": null,
-      "timingNote": "Lisbon, 2027; exact dates not stated on the page.",
-      "summary": "The 58th ESPGHAN Annual Meeting will take place in Lisbon in 2027, according to the page banner.",
+      "timingNote": "Lisbon in 2027; exact dates not stated on the page",
+      "summary": "The 58th ESPGHAN Annual Meeting is scheduled for Lisbon in 2027, according to the page.",
       "topics": [
         "Neonatology",
         "Infection & Vaccines",
@@ -194,8 +173,8 @@
       "region": "Americas",
       "start": null,
       "end": null,
-      "timingNote": "Dates not stated on page",
-      "summary": "The Pediatric Academic Societies 2027 meeting page lists registration, program, abstracts and workshops, but gives no dates or location.",
+      "timingNote": "Dates not stated on this page; see the Key Dates page.",
+      "summary": "Information page for the PAS 2027 meeting, covering registration, program, abstracts, workshops, CME and key dates.",
       "topics": [
         "Neonatology",
         "Infection & Vaccines",
